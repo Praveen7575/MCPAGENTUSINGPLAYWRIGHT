@@ -52,7 +52,7 @@ test('complete shopping process', async ({ page }) => {
   // Accept terms and purchase using JavaScript click for reliability
   await page.evaluate(() => {
     const checkbox = document.querySelector('.checkbox label');
-    if (checkbox) (checkbox as HTMLElement).click();
+    if (checkbox) checkbox.click();
   });
   
   await page.locator('input[type="submit"]').click();
